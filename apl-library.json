@@ -1,0 +1,20 @@
+{
+  "name": "uptimerobot_cli",
+  "package": "uptimerobot-cli",
+  "version": "1.0.0",
+  "title": "مكتبة uptimerobot_cli — مكتبة uptimerobot_cli للغة APL للغة APL",
+  "description": "مكتبة uptimerobot_cli للغة APL. كلمات عربية للغة APL تلف حزمة uptimerobot_cli.",
+  "entry": "uptimerobot_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "uptimerobot-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "uptimerobot_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-uptimerobot_cli"
+}
